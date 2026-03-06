@@ -89,7 +89,7 @@ src/
 
 ```bash
 # Clone o repositório
-git clone https://github.com/seu-usuario/poo-escola.git
+git clone https://github.com/iannxz/projeto_poo.git
 cd poo-escola
 
 # Instale as dependências
